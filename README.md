@@ -1,4 +1,4 @@
-# window-zig
+# winctl
 
 A minimal macOS window spawner written in Zig, using the Objective-C runtime directly via [`zig-objc`](https://github.com/mitchellh/zig-objc).
 
