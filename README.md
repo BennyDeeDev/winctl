@@ -16,12 +16,12 @@ zig build
 ## Usage
 
 ```sh
-./zig-out/bin/window-zig [options]
+./zig-out/bin/winctl [options]
 ```
 
 | Flag | Description | Default |
-|------|-------------|---------|
-| `-t, --title <str>` | Window title | `window-zig` |
+|------|-------------|----------|
+| `-t, --title <str>` | Window title | `winctl` |
 | `-W, --width <f64>` | Width in points | `800` |
 | `-H, --height <f64>` | Height in points | `600` |
 | `-x, --x <f64>` | X position | `0` |
@@ -32,13 +32,13 @@ zig build
 
 ```sh
 # Default 800x600 window
-./zig-out/bin/window-zig
+./zig-out/bin/winctl
 
 # Custom title and size
-./zig-out/bin/window-zig --title "My Window" --width 1024 --height 768
+./zig-out/bin/winctl --title "My Window" --width 1024 --height 768
 
 # Positioned window
-./zig-out/bin/window-zig --x 400 --y 200 --width 400 --height 300
+./zig-out/bin/winctl --x 400 --y 200 --width 400 --height 300
 ```
 
 The process exits when the window is closed.
@@ -80,7 +80,7 @@ win.open(.{
 });
 ```
 
-All fields are optional — `win.open(.{})` gives you an 800×600 window titled `window-zig`.
+All fields are optional — `win.open(.{})` gives you an 800×600 window titled `winctl`.
 
 ## Dependencies
 

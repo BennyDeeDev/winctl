@@ -9,7 +9,7 @@ pub fn main() !void {
 
     const params = comptime clap.parseParamsComptime(
         \\-h, --help           Display this help and exit.
-        \\-t, --title <str>    Window title (default: window-zig).
+        \\-t, --title <str>    Window title (default: winctl).
         \\-W, --width <f64>    Window width in points (default: 800).
         \\-H, --height <f64>   Window height in points (default: 600).
         \\-x, --x <f64>        Window x position (default: 0).
@@ -30,7 +30,7 @@ pub fn main() !void {
     if (res.args.help != 0)
         return clap.helpToFile(.stderr(), clap.Help, &params, .{});
 
-    const title = try allocator.dupeZ(u8, res.args.title orelse "window-zig");
+    const title = try allocator.dupeZ(u8, res.args.title orelse "winctl");
     defer allocator.free(title);
     const width = res.args.width orelse 800.0;
     const height = res.args.height orelse 600.0;

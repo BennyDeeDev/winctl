@@ -1,6 +1,6 @@
 const objc = @import("objc");
 
-pub const OpenOptions = struct { title: [:0]const u8 = "window-zig", width: f64 = 800, height: f64 = 600, x: f64 = 0, y: f64 = 0 };
+pub const OpenOptions = struct { title: [:0]const u8 = "winctl", width: f64 = 800, height: f64 = 600, x: f64 = 0, y: f64 = 0 };
 
 pub fn open(opts: OpenOptions) void {
     const app = objc.getClass("NSApplication").?.msgSend(objc.Object, "sharedApplication", .{});

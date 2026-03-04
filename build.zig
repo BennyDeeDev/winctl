@@ -19,7 +19,7 @@ pub fn build(b: *std.Build) void {
 
     // CLI executable
     const exe = b.addExecutable(.{
-        .name = "window-zig",
+        .name = "winctl",
         .root_module = b.createModule(.{
             .root_source_file = b.path("src/main.zig"),
             .target = target,
