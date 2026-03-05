@@ -16,6 +16,7 @@ pub fn build(b: *std.Build) void {
     });
     window_mod.addImport("objc", objc_dep);
     window_mod.linkFramework("Cocoa", .{});
+    window_mod.linkFramework("CoreGraphics", .{});
 
     // CLI executable
     const exe = b.addExecutable(.{
